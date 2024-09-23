@@ -1,0 +1,6 @@
+#InterneProzesse 
+
+- Bestimmte Abläufe am InES laufen über Prozess-Karten im [Interne Prozesse](https://teams.microsoft.com/l/entity/com.microsoft.teamspace.tab.planner/_djb2_msteams_prefix_1465781865?context=%7B%22channelId%22%3A%2219%3AMwIDGyPJ0SD-EUJahFoBcYVMKFMLA7m3W-ITwjSI10M1%40thread.tacv2%22%7D&tenantId=e9997a5e-af8d-493d-8127-1bf6bf41c3f2 "https://teams.microsoft.com/l/entity/com.microsoft.teamspace.tab.planner/_djb2_msteams_prefix_1465781865?context=%7B%22channelId%22%3A%2219%3AMwIDGyPJ0SD-EUJahFoBcYVMKFMLA7m3W-ITwjSI10M1%40thread.tacv2%22%7D&tenantId=e9997a5e-af8d-493d-8127-1bf6bf41c3f2")  Teams Board. 
+- Um einen Prozess zu starten, wird die entsprechende Karte in den eigenen Bucket kopiert.
+- Dann wird die Checkliste in der Karte nach und nach abgearbeitet. Bestimmte Aufgaben müssen von CB oder Brigitte übernommen werden, dafür wird die Karte in den Bucket der entsprechenden Person geschoben und die Person wird der Karte zugewiesen. Nur so erfolgt eine Benachrichtigung.
+- Bei widersprüchlichen Informationen gilt der Teams Stand als aktuellste Informationsquelle.
