@@ -1,5 +1,52 @@
-### Willkommen im öfftentlichen InES-Wiki
+# Willkommen im öfftentlichen InES-Wiki
 
-Hier findest du eine Übersicht aller Themen. 
+Hier findest du eine Übersicht aller Themen.   
 **Warnung:** Keine persönlichen Daten auf den Wiki-Seiten teilen!
+
+# Table of Contents
+
+- [Home](Home)
+- [Welcome](Welcome)
+- [Methodenbaukasten Forschung](Forschung/Methodenbaukasten-Forschung)
+- [Arbeitszeugnis](Interne-Prozesse/Arbeitszeugnis)
+- [Hiwi Einstellung](Interne-Prozesse/Hiwi-Einstellung)
+- [Hiwi Verlaengerung](Interne-Prozesse/Hiwi-Verlaengerung)
+- [HowTo InterneProzesse](Interne-Prozesse/HowTo-InterneProzesse)
+- [MA und BA Betreuung](Interne-Prozesse/MA und BA Betreuung)
+- [Urlaubsantrag](Interne-Prozesse/Urlaubsantrag)
+  - [Dienstreise Abrechnung](Interne-Prozesse/Dienstreise/Dienstreise-Abrechnung)
+  - [Dienstreise Antrag](Interne-Prozesse/Dienstreise/Dienstreise-Antrag)
+  - [Exkursion](Interne-Prozesse/Dienstreise/Exkursion)
+  - [Erstattung Barauslage InES Zentralkonto](Interne-Prozesse/Erstattung-Barauslage/Erstattung-Barauslage-InES-Zentralkonto)
+  - [Erstattung Barauslage](Interne-Prozesse/Erstattung-Barauslage/Erstattung-Barauslage)
+- [Double blind Submission mit Code](Konferenzen-und-Journale/Double-blind-Submission-mit-Code)
+- [Erstattung Online Konferenzen](Konferenzen-und-Journale/Erstattung-Online-Konferenzen)
+- [OrcIDs](Konferenzen-und-Journale/OrcIDs)
+- [Publikationen](Konferenzen-und-Journale/Publikationen)
+- [Eingetragene Noten nachtraeglich aendern](Lehre/Eingetragene-Noten-nachtraeglich-aendern)
+- [Software BA MA MTP](Lehre/Software-BA-MA-MTP)
+- [Tutorial Seminar](Lehre/Tutorial-Seminar)
+- [bwUniCluster2.0](Lehre/bwUniCluster2.0)
+  - [Abschlusspraesentationen](Lehre/Abschlussarbeiten/Abschlusspraesentationen)
+  - [Genereller Ablauf BA MA](Lehre/Abschlussarbeiten/Genereller-Ablauf-BA-MA)
+  - [MA Halbzeitpraesentationen](Lehre/Abschlussarbeiten/MA-Halbzeitpraesentationen)
+- [Aussendarstellung HiWis auf Social Media](Orga/Aussendarstellung-HiWis-auf-Social-Media)
+- [FAQ Interne Prozesse](Orga/FAQ-Interne-Prozesse)
+- [Hiwi Einstellung](Orga/Hiwi-Einstellung)
+- [Laufzettel Mitarbeiterausstieg](Orga/Laufzettel-Mitarbeiterausstieg)
+- [Onboarding HowTo](Orga/Onboarding-HowTo)
+- [SPOCs](Orga/SPOCs)
+  - [Apple Beschaffung](Orga/Beschaffung/Apple-Beschaffung)
+  - [Bestellungen Unibibliothek](Orga/Beschaffung/Bestellungen-Unibibliothek)
+  - [Poster Template InES](Orga/CI/Poster-Template-InES)
+  - [Slides Template InES](Orga/CI/Slides-Template-InES)
+- [Home](Overview/Home)
+- [Projektabschluss](Projekte/Projektabschluss)
+- [Projekte Controlling](Projekte/Projekte-Controlling)
+- [Zwischenberichte für Projekte](Projekte/Zwischenberichte-für-Projekte)
+- [DWS Compute Server](Tools-und-Ressourcen/DWS-Compute-Server)
+- [Overleaf LaTeX Onlinezusammenarbeit](Tools-und-Ressourcen/Overleaf-LaTeX-Onlinezusammenarbeit)
+- [Scholar Inbox](Tools-und-Ressourcen/Scholar-Inbox)
+- [Statannotations](Tools-und-Ressourcen/Statannotations)
+
 
