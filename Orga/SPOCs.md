@@ -3,7 +3,7 @@
 
 | Verantwortung                  | Person         |
 | ------------------------------ | -------------- |
-| Lehre                          | Nils           |
+| Lehre                          | Andrej         |
 | Getränke                       | Tobi           |
 | Technik                        | Andrej         |
 | Außendarstellung               | Noah, Sascha   |
