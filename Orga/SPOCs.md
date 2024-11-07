@@ -13,7 +13,7 @@
 | InES Wiki                      | Alina          |
 | Interne Prozesse Dezernat I    | Kristian       |
 | Interne Prozesse Dezernat II   | Patrick        |
-| Raumplanung                    | Janis          |
+| Raumplanung                    | Patrick B.     |
 | Effizienz                      | Janis          |
 | Corporate Identity             | Alina          |
 | Sustainability                 | Kristian       |
